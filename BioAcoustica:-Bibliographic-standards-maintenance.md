@@ -38,3 +38,17 @@ Updates using the current bibliographic interface do not automatically update Ap
 4. `Execute`
 
 5. `Confirm`
+
+## Authorship of biblio nodes
+1. `Content -> Biblio -> View`
+2. Select 'Contributor` from filter dropdown and `Add Filter`
+3. Enter `Scratchpad Team` in `Contributor` field and `Apply Filter`
+
+These were probably added by Ed Baker - and should be assigned to his account.
+
+5. Select all matched nodes.
+6. From the `Operations` dropdown select `Change the author of content`
+7. `Execute`
+8. Select `Edward Baker` (or another user if the content was uploaded by them)
+9. `Next`
+10. `Confirm`
