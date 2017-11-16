@@ -18,7 +18,7 @@
  5. Type the subgenus (_panophrys_) into **Unit name 2**.
  6. Type the species (_rubrimera_) into **Unit name 3**.
  7. In the next tab select **valid** from the drop down menu.
- 8. In the following tab add add author.
+ 8. In the following tab add author.
  9. **Save**.
  10. After following these steps you will be notified that **_Megophryidae_ has had a child**.
 
