@@ -30,4 +30,4 @@
  3. To link the text to the publication find the BioAcoustica ID of the publication (displayed on the publication page) and add [bib]BioacoustocaID[/bib] after the text.
  4. Add species name to **Taxon Description** and click **Save**.
 
-## Adding bioacoustics traits ##
+## Adding bioacoustic traits ##
