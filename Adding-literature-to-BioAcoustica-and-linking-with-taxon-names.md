@@ -27,7 +27,7 @@
 
  1. From the home page in BioAcoustica select **Content** -> **Taxon Description** -> **Add**.
  2. In the description tab, copy and paste acoustic information from the paper into the behaviour box. 
- 3. To link the text to the publication find the BioAcoustica ID of the publication (displayed on the publication page) and add [bib]BioacoustocaID[/bib] after the text.
+ 3. To link the text to the publication find the BioAcoustica ID of the publication (displayed on the publication page) and add [bib]BioacoustocaID[/bib] after the text. Switch to rich text to create link.
  4. Add species name to **Taxon Description** and click **Save**.
 
 ## Adding bioacoustic traits ##
